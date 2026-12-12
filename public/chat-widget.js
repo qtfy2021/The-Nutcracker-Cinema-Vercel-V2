@@ -82,7 +82,7 @@
     var body = document.getElementById('chatBody');
     var userMsg = document.createElement('div');
     userMsg.className = 'chat-msg user';
-    userMsg.innerHTML = '<div class="bubble">' + escapeHtml(text) + '</div>';
+    userMsg.innerHTML = '<div class="avatar"><img src="' + userAvatarUrl + '" alt=""></div><div class="bubble">' + escapeHtml(text) + '</div>';
     body.appendChild(userMsg);
     scrollToBottom();
 
