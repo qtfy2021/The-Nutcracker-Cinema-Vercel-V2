@@ -34,7 +34,12 @@
         '<button id="chatSend">➤</button>' +
       '</div>';
 
-    document.body.appendChild(toggle);
+    var ctrl = document.querySelector('.ctrl');
+    if (ctrl) {
+      ctrl.appendChild(toggle);
+    } else {
+      document.body.appendChild(toggle);
+    }
     document.body.appendChild(panel);
 
     var input = document.getElementById('chatInput');

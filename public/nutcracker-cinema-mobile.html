@@ -132,8 +132,8 @@ nav b{font-size:17px;margin-right:0}nav a{font-size:14px}
 .hero h1{font-size:clamp(38px,12vw,56px);white-space:nowrap}.hero h1 br{display:none}
 .hero .slogan{font-size:17px;line-height:1.45;margin:10px 0 16px}.hero .sub{display:none}
 .actions{align-items:stretch;gap:8px}.actions .btn{padding:12px}
-.ctrl{position:absolute;right:10px;top:10px;bottom:auto;gap:6px;z-index:5}
-.ctrl button{padding:7px 10px;font-size:11px;background:rgba(0,0,0,.6);border-color:rgba(255,255,255,.5)}
+.ctrl{position:fixed;right:10px;bottom:10px;left:10px;top:auto;gap:4px;z-index:30;justify-content:center;flex-wrap:nowrap}
+.ctrl button{padding:6px 8px;font-size:10px;background:rgba(0,0,0,.8);border-color:rgba(255,255,255,.5)}
 .facts .wrap{grid-template-columns:1fr 1fr;gap:12px;font-size:15px;padding-top:18px;padding-bottom:18px}
 .tabs{gap:24px}
 .search{grid-template-columns:1fr;gap:12px}.search .btn{height:52px}.search label+label select{border-left:1px solid #000}
@@ -363,7 +363,7 @@ Promise.all(['data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAMCAgMCAgM
 });
 })();
 </script>
-<div class="ctrl"><button id="music" aria-pressed="false">Play music</button><button id="motion" aria-pressed="true">Effects on</button></div>
+<div class="ctrl"><button id="music" aria-pressed="false">Play music</button><button id="motion" aria-pressed="true">Effects on</button><button id="topBtn" onclick="window.scrollTo({top:0,behavior:'smooth'})">Top</button></div>
 <script>
 (()=>{
 const flames=[[746, 6, 0.357], [531, 9, 0.467], [605, 53, 0.565], [538, 68, 0.51], [603, 69, 0.569], [680, 77, 0.545], [465, 77, 0.275], [467, 95, 0.325], [576, 123, 0.565], [501, 118, 0.486], [495, 142, 0.494], [428, 163, 0.267], [777, 160, 0.471], [761, 169, 0.506], [823, 201, 0.373], [690, 225, 0.588], [412, 235, 0.376], [611, 229, 0.616], [395, 234, 0.286], [491, 275, 0.553], [588, 297, 0.627], [419, 324, 0.51], [849, 326, 0.475], [878, 339, 0.396], [750, 391, 0.596], [650, 394, 0.655], [569, 399, 0.643], [366, 456, 0.514], [607, 487, 0.663], [418, 502, 0.576], [672, 549, 0.663], [683, 546, 0.663], [621, 624, 0.663], [766, 675, 0.639], [771, 681, 0.635], [814, 740, 0.596], [427, 767, 0.576], [228, 781, 0.529], [673, 786, 0.561], [506, 851, 0.494]];
