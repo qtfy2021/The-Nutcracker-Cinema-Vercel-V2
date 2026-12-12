@@ -11,7 +11,7 @@
     toggle.className = 'chat-toggle';
     toggle.id = 'chatToggle';
     toggle.title = 'Ask the Guide';
-    toggle.textContent = '💬';
+    toggle.innerHTML = '<i><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg></i>Ask the Guide';
     toggle.onclick = toggleChat;
 
     var panel = document.createElement('div');
@@ -21,7 +21,7 @@
       '<div class="chat-header">' +
         '<img src="' + botAvatarUrl + '" alt="">' +
         '<div><b>RBO Cinema Guide</b><span>AI assistant</span></div>' +
-        '<button class="close-btn" onclick="document.getElementById(\'chatPanel\').classList.remove(\'open\');document.getElementById(\'chatToggle\').textContent=\'💬\'">×</button>' +
+        '<button class="close-btn" onclick="document.getElementById(\'chatPanel\').classList.remove(\'open\');document.getElementById(\'chatToggle\').innerHTML=\'<i><svg width=\\\'18\\\' height=\\\'18\\\' viewBox=\\\'0 0 24 24\\\' fill=\\\'none\\\' stroke=\\\'#fff\\\' stroke-width=\\\'2\\\' stroke-linejoin=\\\'round\\\'><path d=\\\'M4 5h16v11H9l-5 4z\\\'/></svg></i>Ask the Guide\'">×</button>' +
       '</div>' +
       '<div class="chat-body" id="chatBody">' +
         '<div class="chat-msg">' +
@@ -55,10 +55,10 @@
     chatOpen = !chatOpen;
     if (chatOpen) {
       panel.classList.add('open');
-      toggle.textContent = '×';
+      toggle.innerHTML = '<i><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg></i>×';
     } else {
       panel.classList.remove('open');
-      toggle.textContent = '💬';
+      toggle.innerHTML = '<i><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg></i>Ask the Guide';
     }
   }
 
